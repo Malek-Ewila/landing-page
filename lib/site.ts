@@ -6,9 +6,7 @@
  *   it in uppercase display type; the first and last name are also split
  *   apart in the hero, so keep this as exactly two words.
  * - `description`: used for the page meta description and Open Graph preview.
- * - `email`: intentionally left empty. No verified professional address was
- *   supplied, so the contact section renders a clearly marked placeholder
- *   instead of a guessed or scraped address. Set it to activate the email CTA.
+ * - `email`: contact email address used for the Contact section CTA.
  * - `url`: set NEXT_PUBLIC_SITE_URL in the deployment environment.
  */
 export const site = {
@@ -16,7 +14,7 @@ export const site = {
   role: "Web Developer",
   description:
     "Portfolio of Malek Ewila, a web developer who builds complete websites and web applications from scratch — frontend to backend, clear to use and well structured underneath.",
-  email: null as string | null,
+  email: "malekewila10000@gmail.com",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
 } as const;
 
