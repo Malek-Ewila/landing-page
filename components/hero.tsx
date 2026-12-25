@@ -70,7 +70,7 @@ export function Hero() {
           <p className="enter enter-3 mt-6 max-w-[31rem] text-[1.05rem] leading-[1.65] text-muted md:text-[1.1rem]">
             I&rsquo;m a web developer. I take websites and web applications from
 
-            <span className="mt-[0.85em] block font-display text-[clamp(1.9rem,3.4vw,2.9rem)] leading-none tracking-[0.02em] text-navy">
+            <span className="mt-[0.5em] block font-display text-[clamp(1.9rem,3.4vw,2.9rem)] leading-none tracking-[0.02em] text-navy">
               SCRATCH TO IMPACT<span className="text-leaf">.</span>
             </span>
           </p>
