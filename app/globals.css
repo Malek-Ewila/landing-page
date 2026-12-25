@@ -168,7 +168,7 @@
 
 @keyframes scribble-draw {
   0% {
-    stroke-dashoffset: 1005;
+    stroke-dashoffset: 6085;
     opacity: 0;
   }
   3% {
@@ -181,7 +181,7 @@
 }
 
 .scribble-path {
-  stroke-dasharray: 1000 1020;
+  stroke-dasharray: 6085;
   stroke-dashoffset: 0;
   opacity: 1;
 }
