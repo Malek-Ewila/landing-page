@@ -7,19 +7,19 @@ import { site } from "@/lib/site";
 /*
  * The scribble oval around the name: geometry traced from the provided
  * "wide ovals scribble set" reference (a single continuous hand-drawn loop —
- * the pen sweeps the bottom, climbs the right side, scribbles three quick
- * passes with small hooks across the top, then runs down the left side to
- * close where it started). Stretched over the whole name with
- * preserveAspectRatio="none"; vector-effect keeps the stroke weight uniform
- * at every screen size. The stroke sits behind the letterforms (negative
- * z-index) and the SVG ignores pointer events, so the name stays fully
- * readable, selectable, and clickable. It is decorative, so it is hidden
- * from assistive technology. The draw-on animation lives in globals.css
- * (`.scribble-path`); under prefers-reduced-motion the finished oval simply
- * shows, undrawn.
+ * starting near the top at (363, 12), the pen sweeps down the left side,
+ * across the bottom, climbs the right side, and finishes with three quick
+ * scribble passes with small hooks across the top to close where it started).
+ * Stretched over the whole name with preserveAspectRatio="none"; vector-effect
+ * keeps the stroke weight uniform at every screen size. The stroke sits behind
+ * the letterforms (negative z-index) and the SVG ignores pointer events, so the
+ * name stays fully readable, selectable, and clickable. It is decorative, so it
+ * is hidden from assistive technology. The draw-on animation lives in
+ * globals.css (`.scribble-path`); under prefers-reduced-motion the finished
+ * oval simply shows, undrawn.
  */
 const scribbleOvalPath =
-  "M 32 261 C 43 269, 56 276, 71 281 C 111 295, 163 305, 225 312 C 282 319, 347 322, 417 323 C 425 323, 433 323, 442 323 C 565 323, 695 314, 803 298 C 859 289, 903 276, 936 258 C 978 235, 1000 203, 1000 165 C 1000 133, 984 106, 952 84 C 921 64, 878 49, 823 41 C 737 27, 647 18, 549 12 C 641 12, 733 19, 819 24 C 871 28, 920 31, 966 33 C 968 33, 969 31, 969 29 C 969 27, 968 25, 966 25 C 920 23, 871 20, 819 17 C 698 9, 563 0, 436 6 C 357 4, 272 3, 177 4 C 175 4, 174 6, 174 8 C 174 10, 176 12, 178 12 C 178 12, 178 12, 178 12 C 244 11, 305 11, 363 12 C 227 26, 127 60, 56 116 C 34 134, 18 154, 9 175 C 1 194, 0 213, 6 229 C 11 241, 19 252, 32 261 Z";
+  "M 363 12 C 227 26, 127 60, 56 116 C 34 134, 18 154, 9 175 C 1 194, 0 213, 6 229 C 11 241, 19 252, 32 261 C 43 269, 56 276, 71 281 C 111 295, 163 305, 225 312 C 282 319, 347 322, 417 323 C 425 323, 433 323, 442 323 C 565 323, 695 314, 803 298 C 859 289, 903 276, 936 258 C 978 235, 1000 203, 1000 165 C 1000 133, 984 106, 952 84 C 921 64, 878 49, 823 41 C 737 27, 647 18, 549 12 C 641 12, 733 19, 819 24 C 871 28, 920 31, 966 33 C 968 33, 969 31, 969 29 C 969 27, 968 25, 966 25 C 920 23, 871 20, 819 17 C 698 9, 563 0, 436 6 C 357 4, 272 3, 177 4 C 175 4, 174 6, 174 8 C 174 10, 176 12, 178 12 C 178 12, 178 12, 178 12 C 244 11, 305 11, 363 12 Z";
 
 function ScribbleOval() {
   return (
