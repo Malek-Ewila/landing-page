@@ -4,39 +4,6 @@ import profilePhoto from "@/public/images/profile.webp";
 import { ArrowDownIcon, ArrowRightIcon } from "@/components/icons";
 import { site } from "@/lib/site";
 
-/*
- * Single continuous open hand-drawn oval (exact arc length: 2215.09 units in
- * 1000 × 320 viewBox space). Starts near the top-right-center at (592, 24),
- * sweeps counter-clockwise around the entire name with slight organic
- * asymmetry, and lifts off just past the start at (558, 36). Rendered as a
- * pure SVG stroke (no fills, no masks) with rounded caps and joins; the
- * draw-on animation lives in globals.css (`.scribble-path`).
- */
-const scribbleOvalPath =
-  "M 592 24 C 452.1 19.8, 378.6 14.6, 240 34 C 111.3 52, 19.3 84.1, 16 166 C 12.7 247.9, 93.3 268.5, 210 286 C 363.3 309, 375 305.6, 535 304 C 695 302.4, 714.7 306.7, 840 272 C 938.3 244.8, 987.3 231.9, 984 150 C 980.8 70.1, 928.4 59.2, 835 42 C 721.9 21.2, 662.9 31.8, 558 36";
-
-function ScribbleOval() {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 1000 320"
-      preserveAspectRatio="none"
-      className="pointer-events-none absolute -top-[0.24em] -left-[0.24em] -z-10 h-[calc(100%+0.48em)] w-[calc(100%+0.48em)] text-leaf"
-    >
-      <path
-        d={scribbleOvalPath}
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        vectorEffect="non-scaling-stroke"
-        className="scribble-path"
-      />
-    </svg>
-  );
-}
-
 export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title">
@@ -44,19 +11,12 @@ export function Hero() {
         <div className="lg:col-span-7">
           <p className="enter text-[1.05rem] leading-[1.5] text-muted">Hi, my name is</p>
 
-          {/*
-           * The scribble oval overshoots the heading box vertically (that is
-           * part of its hand-drawn character), so the margins around the h1
-           * are sized in em to keep clear of the intro line above and the
-           * tagline below at every font size.
-           */}
           <h1
             id="hero-title"
             className="enter enter-1 mt-[0.45em] mb-0 font-display text-[clamp(3.4rem,10.5vw,7.9rem)] leading-[0.92] tracking-[0.01em] text-navy"
           >
-            <span className="relative inline-block">
+            <span className="hero-underline relative inline-block pb-[0.14em]">
               {site.name}
-              <ScribbleOval />
             </span>
           </h1>
             
